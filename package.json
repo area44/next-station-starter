@@ -20,25 +20,25 @@
     "motion": "^14.14.0",
     "geist": "^1.9.2",
     "glob": "^14.0.6",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.83.0",
     "next": "^16.4.6",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hooks-global-state": "^2.1.0",
     "react-swipeable": "^7.0.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@area44/biome-config": "^2.3.4",
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.23.0"
 }
